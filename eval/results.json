@@ -1,0 +1,271 @@
+{
+  "total_questions": 30,
+  "answerable_count": 24,
+  "unanswerable_count": 6,
+  "chunks_indexed": 9,
+  "retrieval_hit_at_3_pct": 100.0,
+  "answer_citation_accuracy_pct": 100.0,
+  "unanswerable_refusal_rate_pct": 83.3,
+  "latency_p50_ms": 0.03,
+  "latency_p95_ms": 0.04,
+  "details": [
+    {
+      "id": "Q01",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.05
+    },
+    {
+      "id": "Q02",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.04
+    },
+    {
+      "id": "Q03",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q04",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q05",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.02
+    },
+    {
+      "id": "Q06",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q07",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q08",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q09",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.02
+    },
+    {
+      "id": "Q10",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q11",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q12",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.02
+    },
+    {
+      "id": "Q13",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q14",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.02
+    },
+    {
+      "id": "Q15",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q16",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q17",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.02
+    },
+    {
+      "id": "Q18",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.02
+    },
+    {
+      "id": "Q19",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.02
+    },
+    {
+      "id": "Q20",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.02
+    },
+    {
+      "id": "Q21",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q22",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q23",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "Q24",
+      "type": "answerable",
+      "hit_at_3": true,
+      "cited": true,
+      "term_ok": true,
+      "refused": false,
+      "latency_ms": 0.03
+    },
+    {
+      "id": "U01",
+      "type": "unanswerable",
+      "refused": true,
+      "top_score": 0.0,
+      "latency_ms": 0.01
+    },
+    {
+      "id": "U02",
+      "type": "unanswerable",
+      "refused": true,
+      "top_score": 0.0,
+      "latency_ms": 0.01
+    },
+    {
+      "id": "U03",
+      "type": "unanswerable",
+      "refused": true,
+      "top_score": 0.0,
+      "latency_ms": 0.01
+    },
+    {
+      "id": "U04",
+      "type": "unanswerable",
+      "refused": true,
+      "top_score": 0.0,
+      "latency_ms": 0.01
+    },
+    {
+      "id": "U05",
+      "type": "unanswerable",
+      "refused": false,
+      "top_score": 0.1791,
+      "latency_ms": 0.02
+    },
+    {
+      "id": "U06",
+      "type": "unanswerable",
+      "refused": true,
+      "top_score": 0.0,
+      "latency_ms": 0.01
+    }
+  ]
+}
