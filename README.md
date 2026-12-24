@@ -53,4 +53,4 @@ Returns structured JSON matching `RAGResponse`: `answer`, `citations[]` (`chunk_
 
 - **What I built:** FastAPI `/health`, `/ingest`, `/query` endpoints, local TF-IDF cosine vector index, chunking with deterministic `source::chunk_N` IDs, Pydantic citation/abstention schema, `<untrusted_context>` prompt-injection wrapper, 30-question eval harness, unit tests, Dockerfile, and GitHub Actions CI.
 - **What I reused:** FastAPI, Pydantic, Uvicorn, pytest, and optional Google Gemini REST API.
-- **What failed / lessons learned:** One unanswerable question (`U04` / lexical overlap with `configure`) exceeded the `0.14` abstention threshold — kept in `eval/results.json` as an honest failure mode rather than overfitting the threshold.
+- **What failed / lessons learned:** One unanswerable question (`U05` — `"Which planet has the most moons in the solar system?"`, `top_score: 0.1791`) exceeded the `0.14` abstention threshold due to lexical overlap on the word `"system"` — kept in `eval/results.json` as an honest failure mode rather than overfitting the threshold.
