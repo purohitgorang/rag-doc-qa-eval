@@ -6,8 +6,9 @@ import time
 from pathlib import Path
 from typing import Optional
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, Header, HTTPException
 from pydantic import BaseModel, Field
+import hmac
 
 from app.generator import RAGResponse, generate_grounded_answer
 from app.retriever import LocalVectorIndex
@@ -47,7 +48,12 @@ def health():
 
 
 @app.post("/ingest")
-def ingest(req: IngestRequest):
+def ingest(req: IngestRequest, x_ingest_key: Optional[str] = Header(default=None)):
+    # Simple API-key check so random callers can't overwrite the local index
+    expected_key = os.getenv("INGEST_API_KEY", "").strip()
+    if expected_key:
+        if not x_ingest_key or not hmac.compare_digest(x_ingest_key.strip(), expected_key):
+            raise HTTPException(status_code=401, detail="Invalid or missing X-Ingest-Key.")
     safe_source = Path(req.source).name
     added = index.add_document(safe_source, req.content)
     index.build()

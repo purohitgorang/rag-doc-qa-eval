@@ -39,3 +39,9 @@ def test_query_refuses_unanswerable_question():
 def test_query_enforces_length_limit():
     r = client.post("/query", json={"question": "a" * 1200})
     assert r.status_code == 422
+
+
+def test_ingest_rejects_wrong_key_when_configured(monkeypatch):
+    monkeypatch.setenv("INGEST_API_KEY", "secret123")
+    r = client.post("/ingest", json={"source": "note.md", "content": "Hello world test content for ingestion."})
+    assert r.status_code == 401
